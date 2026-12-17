@@ -1,0 +1,108 @@
+<html>
+    <head>
+        <meta charset = "UTF-8">
+        <meta name = "viewport" content = "width=device-width, initial-scale=1.0">
+
+        <title>Game Deal Finder</title>
+
+        <link rel = "stylesheet" href = "styles.css">
+        <link rel = "stylesheet" href = "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+        <script src = "https://cdn.jsdelivr.net/npm/chart.js"></script>
+        <script src = "script.js" defer></script>
+    </head>
+
+    <body>
+        <header>
+            <h1>Game Deal Finder</h1>
+            <p>Find the best deals for your favorite games!</p>
+        </header>
+
+        <nav>
+            <a href = "home.html">Home</a>
+            <a href = "deals.html">Game Deals</a>
+            <a href = "about.html">About</a>
+        </nav>
+
+        <main>
+
+            <section class="welcome">
+                <h2>Welcome to Game Deal Finder!</h2>
+                <p>
+                    Are you looking for the best deal for a game you've been wanting to buy?
+                    Or are you looking for a game to try out without spending too much money?
+                    Welcome to Game Deal Finder where we help you find the best deals for video games!
+                </p>
+
+                <a href = "deals.html" class = "button">Browse Game Deals</a>
+            </section>
+
+            <section class = "features">
+                <h2>What You Can Do</h2>
+
+                <div class = "feature-container">
+
+                    <div class = "feature-box">
+                        <h3>Find Game Deals</h3>
+                        <p>Browse video games and compare their current prices.</p>
+                    </div>
+
+                    <div class = "feature-box">
+                        <h3>Save Favorites</h3>
+                        <p>Save games you are interested in so you can find them later.</p>
+                    </div>
+
+                    <div class = "feature-box">
+                        <h3>Discover Games</h3>
+                        <p>Explore different games and find something new to play.</p>
+                    </div>
+
+                </div>
+            </section>
+
+            <section class = "featured-games">
+                <h2>Featured Games</h2>
+                <p>Explore some popular video games.</p>
+
+                <div class = "swiper">
+                    <div class = "swiper-wrapper">
+
+                        <div class = "swiper-slide">
+                            <img src = "https://placehold.co/300x180?text=Elden+Ring" alt = "Elden Ring">
+                            <h3>Elden Ring</h3>
+                        </div>
+
+                        <div class = "swiper-slide">
+                            <img src = "https://placehold.co/300x180?text=Cyberpunk+2077" alt = "Cyberpunk 2077">
+                            <h3>Cyberpunk 2077</h3>
+                        </div>
+
+                        <div class = "swiper-slide">
+                            <img src = "https://placehold.co/300x180?text=God+of+War" alt = "God of War">
+                            <h3>God of War</h3>
+                        </div>
+
+                    </div>
+
+                    <div class = "swiper-pagination"></div>
+                </div>
+            </section>
+
+            <section class = "game-chart">
+                <h2>Game Deal Price Comparison</h2>
+                <p>Example comparison of regular game prices.</p>
+
+                <canvas id = "gameChart"></canvas>
+            </section>
+
+        </main>
+
+        <footer>
+            <p>2026 Game Deal Finder by Vince Baluis</p>
+        </footer>
+
+        <script src = "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+        <script src = "home.js" defer></script>
+
+    </body>
+</html>
