@@ -16,7 +16,7 @@ async function loadDeals() {
                 <img src="${game.thumb}" alt="${game.title}" width="150">
                 <p>Sale Price: $${game.salePrice}</p>
                 <p>Normal Price: $${game.normalPrice}</p>
-                <p>Store: ${game.storeID}</p>
+                <p>Store: ${game.storeName}</p>
                 <button class="button">Save Favorite</button>
             `;
 
@@ -45,7 +45,7 @@ async function saveFavorite(game) {
                 game_id: game.gameID,
                 game_title: game.title,
                 game_image: game.thumb,
-                store_name: game.storeID,
+                store_name: game.storeName,
                 deal_url: "https://www.cheapshark.com/redirect?dealID=" + game.dealID
             })
         });
