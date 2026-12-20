@@ -27,7 +27,6 @@ async function loadFeaturedGames() {
             spaceBetween: 15,
             loop: games.length > 1,
 
-            // NEW: Left and right arrow navigation
             navigation: {
                 nextEl: ".swiper-button-next",
                 prevEl: ".swiper-button-prev"
