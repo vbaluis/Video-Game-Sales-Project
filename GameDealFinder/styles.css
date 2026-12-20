@@ -85,6 +85,7 @@ section {
 }
 
 /* FEATURES AND GAME CARDS */
+.feature-container,
 #deals-container,
 #favorites-container {
     display: flex;
@@ -128,7 +129,6 @@ footer {
 
 /* FEATURED GAME CAROUSEL */
 .featured-games {
-    margin-top: 40px;
     text-align: center;
 }
 
