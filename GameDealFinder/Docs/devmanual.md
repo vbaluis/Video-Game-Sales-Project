@@ -17,8 +17,6 @@ The website has three main pages:
 - JavaScript
 - CheapShark API
 - Supabase
-- Chart.js
-- Swiper.js
 - Vercel
 
 ## 3. Installation Instructions
