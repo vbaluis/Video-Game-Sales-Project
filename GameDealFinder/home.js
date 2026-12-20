@@ -24,8 +24,14 @@ async function loadFeaturedGames() {
 
         new Swiper(".swiper", {
             slidesPerView: 1,
-            spaceBetween: 20,
+            spaceBetween: 15,
             loop: games.length > 1,
+
+            // NEW: Left and right arrow navigation
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev"
+            },
 
             pagination: {
                 el: ".swiper-pagination",
