@@ -127,20 +127,6 @@ footer {
     margin-top: 30px;
 }
 
-/* FOR SMALLER SCREEN */
-@media (max-width: 700px) {
-    .feature-container,
-    #deals-container,
-    #favorites-container {
-        flex-direction: column;
-    }
-
-    nav {
-        gap: 15px;
-    }
-}
-
-
 /* FEATURED GAME CAROUSEL */
 .featured-games {
     margin-top: 40px;
@@ -152,17 +138,27 @@ footer {
     padding: 20px 0 40px;
 }
 
-.swiper-slide {
+.featured-games .swiper-slide {
     background-color: white;
     padding: 20px;
     border-radius: 10px;
+    height: auto;
+    text-align: center;
 }
 
-.swiper-slide img {
+.featured-games .swiper-slide img {
     width: 100%;
     height: 180px;
     object-fit: cover;
-    border-radius: 5px;
+    border-radius: 8px;
+}
+
+.featured-games .swiper-slide h3 {
+    margin: 15px 0 10px;
+}
+
+.featured-games .swiper-slide p {
+    line-height: 1.5;
 }
 
 /* GAME PRICE CHART */
@@ -175,4 +171,17 @@ footer {
 
 .game-chart canvas {
     max-height: 350px;
+}
+
+/* FOR SMALLER SCREEN */
+@media (max-width: 700px) {
+    .feature-container,
+    #deals-container,
+    #favorites-container {
+        flex-direction: column;
+    }
+
+    nav {
+        gap: 15px;
+    }
 }
