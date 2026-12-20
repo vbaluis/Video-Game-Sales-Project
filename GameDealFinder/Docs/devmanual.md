@@ -25,7 +25,7 @@ To work on this project, you will need Node.js, npm, and a code editor such as V
 
 1. Download or clone the project from GitHub.
 2. Open the project folder in Visual Studio Code.
-3. Open the terminal inside the `Game Deal Finder` folder.
+3. Open the terminal inside the `GameDealFinder` folder.
 4. Install the project dependencies by running:
 
 ```bash
@@ -36,11 +36,9 @@ npm install
 6. Add the Supabase environment variables:
 
 ```env
-SUPABASE_URL=your_supabase_project_url
-SUPABASE_SECRET_KEY=your_supabase_secret_key
+SUPABASE_URL=https://bpvyuajmgvhftqcavsja.supabase.co
+SUPABASE_SECRET_KEY=sb_secret_R2mV6g7aYQoYTi26dnrznQ_5ePiq25W
 ```
-
-The actual Supabase credentials must be provided by the project owner.
 
 ## 4. Running the Project
 
