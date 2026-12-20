@@ -36,8 +36,7 @@ npm install
 6. Add the Supabase environment variables:
 
 ```env
-SUPABASE_URL=https://bpvyuajmgvhftqcavsja.supabase.co
-SUPABASE_SECRET_KEY=sb_secret_R2mV6g7aYQoYTi26dnrznQ_5ePiq25W
+SUPABASE URL and KEY will be in the comment.
 ```
 
 ## 4. Running the Project
