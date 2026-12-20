@@ -142,7 +142,6 @@ footer {
     background-color: white;
     padding: 20px;
     border-radius: 10px;
-    height: auto;
     text-align: center;
 }
 
@@ -155,6 +154,10 @@ footer {
 
 .featured-games .swiper-slide h3 {
     margin: 15px 0 10px;
+}
+
+.featured-games .swiper-slide p {
+    line-height: 1.5;
 }
 
 .featured-games .swiper-button-next,
