@@ -1,43 +1,68 @@
-window.addEventListener("load", function() {
+async function loadFeaturedGames() {
+    const featuredContainer = document.getElementById("featured-games-container");
 
-    const swiper = new Swiper(".swiper", {
-        slidesPerView: 1,
-        spaceBetween: 20,
-        loop: true,
+    try {
+        const response = await fetch("/api/deals");
+        const games = await response.json();
 
-        pagination: {
-            el: ".swiper-pagination",
-            clickable: true
-        },
+        featuredContainer.innerHTML = "";
 
-        breakpoints: {
-            600: {
-                slidesPerView: 2
+        games.slice(0, 5).forEach(function(game) {
+            const gameSlide = document.createElement("div");
+            gameSlide.className = "swiper-slide";
+
+            gameSlide.innerHTML = `
+                <img src="${game.thumb}" alt="${game.title}">
+                <h3>${game.title}</h3>
+                <p>Sale Price: $${game.salePrice}</p>
+                <p>Normal Price: $${game.normalPrice}</p>
+                <p>Store: ${game.storeName}</p>
+            `;
+
+            featuredContainer.appendChild(gameSlide);
+        });
+
+        new Swiper(".swiper", {
+            slidesPerView: 1,
+            spaceBetween: 20,
+            loop: games.length > 1,
+
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true
             },
 
-            900: {
-                slidesPerView: 3
+            breakpoints: {
+                600: {
+                    slidesPerView: 2
+                },
+
+                900: {
+                    slidesPerView: 3
+                }
             }
-        }
-    });
+        });
 
-    const chart = document.getElementById("gameChart");
+    } catch (error) {
+        featuredContainer.innerHTML = "<p>Could not load featured games.</p>";
+        console.error(error);
+    }
+}
 
+const chart = document.getElementById("gameChart");
+
+if (chart) {
     new Chart(chart, {
         type: "bar",
-
         data: {
             labels: ["Elden Ring", "Cyberpunk 2077", "God of War"],
-
             datasets: [{
                 label: "Regular Game Price ($)",
                 data: [59.99, 49.99, 39.99]
             }]
         },
-
         options: {
             responsive: true,
-
             scales: {
                 y: {
                     beginAtZero: true
@@ -45,5 +70,6 @@ window.addEventListener("load", function() {
             }
         }
     });
+}
 
-});
+loadFeaturedGames();
